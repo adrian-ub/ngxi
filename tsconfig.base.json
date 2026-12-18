@@ -698,7 +698,28 @@
       "@ngxi/uix-sharp/w": ["./packages/uix-sharp/w/src/index.ts"],
       "@ngxi/uix-sharp/x": ["./packages/uix-sharp/x/src/index.ts"],
       "@ngxi/uix-sharp/y": ["./packages/uix-sharp/y/src/index.ts"],
-      "@ngxi/uix-sharp/z": ["./packages/uix-sharp/z/src/index.ts"]
+      "@ngxi/uix-sharp/z": ["./packages/uix-sharp/z/src/index.ts"],
+      "@ngxi/esoteric": ["./packages/esoteric/src/index.ts"],
+      "@ngxi/iconaut": ["./packages/iconaut/src/index.ts"],
+      "@ngxi/iconaut/duo": ["./packages/iconaut/duo/src/index.ts"],
+      "@ngxi/iconaut/duotone": ["./packages/iconaut/duotone/src/index.ts"],
+      "@ngxi/iconaut/solid": ["./packages/iconaut/solid/src/index.ts"],
+      "@ngxi/kineticons": ["./packages/kineticons/src/index.ts"],
+      "@ngxi/kineticons/duotone": [
+        "./packages/kineticons/duotone/src/index.ts"
+      ],
+      "@ngxi/kineticons/filled": ["./packages/kineticons/filled/src/index.ts"],
+      "@ngxi/kubai-duotone": ["./packages/kubai-duotone/src/index.ts"],
+      "@ngxi/kubai-line": ["./packages/kubai-line/src/index.ts"],
+      "@ngxi/noviair": ["./packages/noviair/src/index.ts"],
+      "@ngxi/noviair-light": ["./packages/noviair-light/src/index.ts"],
+      "@ngxi/pullo": ["./packages/pullo/src/index.ts"],
+      "@ngxi/pullo/bold": ["./packages/pullo/bold/src/index.ts"],
+      "@ngxi/pullo/duotone": ["./packages/pullo/duotone/src/index.ts"],
+      "@ngxi/pullo/fill": ["./packages/pullo/fill/src/index.ts"],
+      "@ngxi/pullo/light": ["./packages/pullo/light/src/index.ts"],
+      "@ngxi/pullo/thin": ["./packages/pullo/thin/src/index.ts"],
+      "@ngxi/xero-emoji": ["./packages/xero-emoji/src/index.ts"]
     }
   },
   "exclude": ["node_modules", "tmp"]
