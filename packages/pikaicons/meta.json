@@ -1,0 +1,24 @@
+{
+  "lastModified": 1797495067,
+  "split": {
+    "hasBaseIcons": true,
+    "entries": [
+      {
+        "name": "contrast",
+        "suffix": "contrast"
+      },
+      {
+        "name": "duo-solid",
+        "suffix": "duo-solid"
+      },
+      {
+        "name": "duo-stroke",
+        "suffix": "duo-stroke"
+      },
+      {
+        "name": "solid",
+        "suffix": "solid"
+      }
+    ]
+  }
+}

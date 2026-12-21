@@ -1,0 +1,19 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../../dist/out-tsc",
+    "declaration": true,
+    "declarationMap": true,
+    "inlineSources": true,
+    "types": []
+  },
+  "include": ["src/**/*.ts", "glass/src/**/*.ts", "glass-light/src/**/*.ts"],
+  "exclude": [
+    "src/**/*.spec.ts",
+    "src/**/*.test.ts",
+    "glass/src/**/*.spec.ts",
+    "glass/src/**/*.test.ts",
+    "glass-light/src/**/*.spec.ts",
+    "glass-light/src/**/*.test.ts"
+  ]
+}
