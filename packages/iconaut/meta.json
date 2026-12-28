@@ -1,0 +1,20 @@
+{
+  "lastModified": 1797673785,
+  "split": {
+    "hasBaseIcons": true,
+    "entries": [
+      {
+        "name": "duo",
+        "suffix": "duo"
+      },
+      {
+        "name": "duotone",
+        "suffix": "duotone"
+      },
+      {
+        "name": "solid",
+        "suffix": "solid"
+      }
+    ]
+  }
+}

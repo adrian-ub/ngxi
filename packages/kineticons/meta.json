@@ -1,0 +1,16 @@
+{
+  "lastModified": 1795936507,
+  "split": {
+    "hasBaseIcons": true,
+    "entries": [
+      {
+        "name": "duotone",
+        "suffix": "duotone"
+      },
+      {
+        "name": "filled",
+        "suffix": "filled"
+      }
+    ]
+  }
+}

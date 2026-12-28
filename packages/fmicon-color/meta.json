@@ -1,0 +1,16 @@
+{
+  "lastModified": 1797673590,
+  "split": {
+    "hasBaseIcons": true,
+    "entries": [
+      {
+        "name": "glass",
+        "suffix": "glass"
+      },
+      {
+        "name": "glass-light",
+        "suffix": "glass-light"
+      }
+    ]
+  }
+}

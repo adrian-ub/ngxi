@@ -1,0 +1,29 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../../dist/out-tsc",
+    "declaration": true,
+    "declarationMap": true,
+    "inlineSources": true,
+    "types": []
+  },
+  "include": [
+    "src/**/*.ts",
+    "contrast/src/**/*.ts",
+    "duo-solid/src/**/*.ts",
+    "duo-stroke/src/**/*.ts",
+    "solid/src/**/*.ts"
+  ],
+  "exclude": [
+    "src/**/*.spec.ts",
+    "src/**/*.test.ts",
+    "contrast/src/**/*.spec.ts",
+    "contrast/src/**/*.test.ts",
+    "duo-solid/src/**/*.spec.ts",
+    "duo-solid/src/**/*.test.ts",
+    "duo-stroke/src/**/*.spec.ts",
+    "duo-stroke/src/**/*.test.ts",
+    "solid/src/**/*.spec.ts",
+    "solid/src/**/*.test.ts"
+  ]
+}
