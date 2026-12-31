@@ -1,0 +1,26 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../../dist/out-tsc",
+    "declaration": true,
+    "declarationMap": true,
+    "inlineSources": true,
+    "types": []
+  },
+  "include": [
+    "src/**/*.ts",
+    "duo/src/**/*.ts",
+    "duotone/src/**/*.ts",
+    "solid/src/**/*.ts"
+  ],
+  "exclude": [
+    "src/**/*.spec.ts",
+    "src/**/*.test.ts",
+    "duo/src/**/*.spec.ts",
+    "duo/src/**/*.test.ts",
+    "duotone/src/**/*.spec.ts",
+    "duotone/src/**/*.test.ts",
+    "solid/src/**/*.spec.ts",
+    "solid/src/**/*.test.ts"
+  ]
+}

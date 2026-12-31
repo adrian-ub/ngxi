@@ -1,0 +1,32 @@
+{
+  "lastModified": 1797673560,
+  "split": {
+    "hasBaseIcons": true,
+    "entries": [
+      {
+        "name": "bold",
+        "suffix": "bold"
+      },
+      {
+        "name": "broken",
+        "suffix": "broken"
+      },
+      {
+        "name": "bulk",
+        "suffix": "bulk"
+      },
+      {
+        "name": "duotone",
+        "suffix": "duotone"
+      },
+      {
+        "name": "outline",
+        "suffix": "outline"
+      },
+      {
+        "name": "twotone",
+        "suffix": "twotone"
+      }
+    ]
+  }
+}
